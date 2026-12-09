@@ -40,12 +40,12 @@
 
 <br>
 <br>
-<!--
-<p align="center">
-    <a href="https://github.com/JorgeDevmm" ><img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=JorgeDevmm&theme=dracula">
-</p>
 
+<p align="center">
+    <a href="https://github.com/JorgeDevmm">
+        <img src="https://github-stats-extended.vercel.app/api?username=JorgeDevmm&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=radical" alt="GitHub stats">
+    </a>
+</p>
 
 
 
