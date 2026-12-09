@@ -3,10 +3,10 @@
     <b>Welcome to my page!</b><br><br>
     <i>
         I'm Jorge.<br>
-        Systems Engineer with experience in software development, quality assurance, and DevOps. I develop applications with Java, Python, JavaScript, TypeScript, and React, and I work with MySQL and MongoDB databases. I design and automate E2E and API tests with Playwright, Selenium, Cucumber, and Serenity BDD, and I set up CI/CD pipelines with GitHub Actions and self-hosted runners. I adapt easily to change, and I'm excited to keep growing in AI-driven development, applying AI agents across the full cycle of development, testing, and deployment..<br><br>
+        Systems Engineer with experience in software development, quality assurance, and DevOps. I develop applications with Java, Python, JavaScript, TypeScript, and React, and I work with MySQL and MongoDB databases. I design and automate E2E and API tests with Playwright, Selenium, Cucumber, and Serenity BDD, and I set up CI/CD pipelines with GitHub Actions and self-hosted runners. I adapt easily to change, and I'm excited to keep growing in AI-driven development, applying AI agents across the full cycle of development, testing, and deployment.<br><br>
     <!--</i><br>-->
     <a href="https://www.linkedin.com/in/jorge-luis-monzon-morales">
-        <img src="https://img.shields.io/badge/LINKEDIN-black?style=for-the-badge&logo=LINKEDIN" alt="LinkedIn">
+        <img src="https://img.shields.io/badge/LINKEDIN-blue?style=for-the-badge&logo=LINKEDIN" alt="LinkedIn">
     </a>
     <!--<a href="https://twitter.com/JorgeDevmm">
         <img src="https://img.shields.io/badge/TWITTER-black?style=for-the-badge&logo=Twitter" alt="twitter">-->
